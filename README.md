@@ -50,8 +50,3 @@ I'm a Computer Science Engineering student passionate about application developm
 
 ---
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bhavya-r025&theme=tokyonight&hide_border=true"/>
-</p>
