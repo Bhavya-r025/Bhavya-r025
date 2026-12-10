@@ -40,12 +40,15 @@ I'm a Computer Science Engineering student passionate about application developm
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ---
 
-## 📊 GitHub Statistics
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bhavya-r025&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavya-r025&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bhavya-r025&theme=tokyonight&hide_border=true"/>
 </p>
+
+---
 
 ## 🔥 Contribution Streak
 
