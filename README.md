@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Bhavya Reddy! 👋
 
-<!--
-**Bhavya-r025/Bhavya-r025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student passionate about application development, technology and building practical solutions. I enjoy exploring new tools, developing applications and continuously improving my technical skills.
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💡 Interested in Software Development and Application Development.
+- 🚀 Building practical projects to strengthen my technical knowledge.
+- 🌱 Continuously learning new technologies and development tools.
+- 🎯 Aspiring to become an industry-ready software professional.
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+**Programming Languages**
+- Python
+- Java (Learning)
+
+**Frameworks & Technologies**
+- Flask
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- SQLite
+-
